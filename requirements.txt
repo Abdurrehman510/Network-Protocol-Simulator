@@ -1,0 +1,17 @@
+# Network Protocol Simulator - Python Dependencies
+# Python 3.8+ required
+
+# GUI Framework (usually comes with Python)
+# tkinter - Standard GUI library (included in most Python distributions)
+
+# Data visualization and plotting
+matplotlib>=3.5.0
+
+# Numerical operations
+numpy>=1.21.0
+
+# For testing
+# unittest - Standard library (no installation needed)
+
+# Optional: For enhanced features
+# Pillow>=9.0.0  # Image processing (if needed for GUI enhancements)
